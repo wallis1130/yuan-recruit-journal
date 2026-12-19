@@ -5,3 +5,7 @@
 .recruit-highlights{display:grid;gap:10px;margin-top:22px}.highlight-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 16px;background:#fff9ef;border-radius:10px;color:#65491e}.highlight-info{min-width:0;flex:1}.highlight-info span,.highlight-count span{display:block;font-size:14px;line-height:1.6}.highlight-info strong,.highlight-count strong{display:block;color:#a26c19;font-size:18px;line-height:1.6;font-weight:500;overflow-wrap:anywhere}.highlight-count{flex-shrink:0;min-width:56px;text-align:right}@media(max-width:420px){.highlight-row{padding:12px;gap:10px}.highlight-info span{font-size:13px}.highlight-info strong,.highlight-count strong{font-size:17px}}
 
 .pool-order{display:flex;gap:4px}.pool-order button{padding:6px;min-width:32px;min-height:40px}.pool-order button:disabled{opacity:.3;cursor:default}.compact-heading{flex-wrap:wrap}.compact-heading h3{min-width:0;overflow-wrap:anywhere}.record-row{display:flex;align-items:stretch;gap:6px}.record-row .record{flex:1;min-width:0}.record-delete{flex-shrink:0;padding:8px;min-width:44px}.record-info{min-width:0}.record-info small{overflow-wrap:anywhere}
+
+/* Keep mobile input focus at the normal page scale. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media(max-width:600px){input,select,textarea,input[type=file]{font-size:16px}.pity-label input{font-size:26px}}
